@@ -1,7 +1,9 @@
 const greet= 'Tumbuka';
 
-if(greet==='Tumbuka' || greet==='Yao'){
+if(greet==='Yao'){
     console.log("Muli Uli")
+}else if(greet==='Tumbuka'){
+        console.log("muli uli")
 }else if(greet==='chichewa'){
         console.log("muli bwanj")
 }else{
